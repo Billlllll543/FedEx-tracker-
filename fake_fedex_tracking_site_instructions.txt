@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FedEx Tracking</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; padding: 20px; }
+        .container { max-width: 500px; margin: auto; background: white; padding: 20px; border-radius: 10px; }
+        .header { text-align: center; }
+        .header h1 { color: #4D148C; }
+        .status { background: #eee; padding: 10px; margin-top: 20px; border-radius: 5px; }
+        .status span { display: block; margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>FedEx</h1>
+            <p>Tracking Number: <strong>TRK3197</strong></p>
+        </div>
+        <div class="status">
+            <span><strong>Status:</strong> In Transit</span>
+            <span><strong>From:</strong> California</span>
+            <span><strong>To:</strong> Lagos, Nigeria</span>
+            <span><strong>Label Created:</strong> 09/12/25 12:07 AM</span>
+            <span><strong>Carrier:</strong> Peter Binary</span>
+        </div>
+        <p style="margin-top: 30px; font-size: 0.9em; color: gray;">This tracking information will update once the package reaches your local distribution center.</p>
+    </div>
+</body>
+</html>
